@@ -6,7 +6,7 @@ Kızım Burçin için yaptığım 3D platform oyunu. Tarayıcıda açılır, tel
 
 
 
-!\[Oyundan bir görüntü](ekran.png)
+!\[Oyundan bir görüntü](https://raw.githubusercontent.com/burakerdal-pro/burcin-oyunu-web/main/ekran.png)
 
 
 
